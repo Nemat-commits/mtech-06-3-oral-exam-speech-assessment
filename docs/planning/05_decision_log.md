@@ -1,0 +1,8 @@
+# Decision Log (ADRs) — Project 06.3
+
+- **ADR-001 (Whisper `tiny.en` via Hugging Face Transformers / PyTorch CPU vs. MFA):** Chosen over Montreal Forced Aligner (heavy conda-only Kaldi binaries fragile in Docker/Windows) and large Whisper models (slow CPU, > 500 MB ZIP). `openai/whisper-tiny.en` runs cleanly on CPU via PyTorch.
+- **ADR-002 (Adaptive RMS/ZCR VAD vs. WebRTC/Silero):** Zero native C-compiler dependency on Windows Python 3.11; deterministic, verified against 30 controlled recordings with known injected silence gaps (exact pause count/duration ground truth).
+- **ADR-003 (CMUdict/G2P + Needleman–Wunsch Phoneme GOP Proxy):** Computes explicit phoneme-level alignment (`sub`/`del`/`ins`) and per-phoneme substitution penalties using `cmudict` / rule-based fallback G2P, transparently documenting that true frame-level acoustic log-posterior GOP requires forced acoustic alignment (e.g., `wav2vec2-base-960h` on GPU).
+- **ADR-004 (React + Vite Frontend Built to FastAPI Static):** Satisfies Brief Section 7 explicit `React` requirement while avoiding running a separate Node runtime container during M-Tech check (`node_modules/` excluded from ZIP!).
+- **ADR-005 (Mandatory Override Reason Guard):** `PATCH /recordings/{id}/override` rejects empty/short reason strings with HTTP `422 OVERRIDE_REASON_REQUIRED` — satisfies Brief Section 9 ("Examiner override is stored with a reason") and Section 16 failure case.
+- **ADR-006 (Strict Honesty on Human Raters):** Ships ready-to-fill `data/annotation_sheet_30_recordings.csv` and `scripts/compute_examiner_agreement.py` (Cohen's Kappa, Pearson r, ICC) rather than fabricating fake human annotations or fake two-examiner scores.
