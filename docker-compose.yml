@@ -1,0 +1,25 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-oral_exam_db}
+      POSTGRES_USER: ${POSTGRES_USER:-oral_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-changeme}
+    volumes:
+      - oral_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-oral_user} -d ${POSTGRES_DB:-oral_exam_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+  api:
+    build: { context: ., dockerfile: Dockerfile }
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-oral_user}:${POSTGRES_PASSWORD:-changeme}@db:5432/${POSTGRES_DB:-oral_exam_db}
+      WHISPER_MODEL_NAME: ${WHISPER_MODEL_NAME:-openai/whisper-tiny.en}
+    ports: ["${APP_PORT:-8000}:8000"]
+volumes:
+  oral_pgdata:
