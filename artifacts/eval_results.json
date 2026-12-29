@@ -1,0 +1,21 @@
+{
+  "clips_evaluated": 30,
+  "asr_model": "openai/whisper-tiny.en",
+  "asr_wer_summary": {
+    "mean_wer": 0.0546,
+    "median_wer": 0.0,
+    "male_voice_mean_wer": 0.0182,
+    "female_voice_mean_wer": 0.0911
+  },
+  "fluency_validation_30": {
+    "pause_count_mae": 0.0,
+    "pause_duration_mae_s": 0.013,
+    "pause_duration_pearson_r": 1.0,
+    "ground_truth_type": "Exact programmatically injected silence gaps on 30 TTS clips (manual human Praat annotation still pending)."
+  },
+  "human_examiner_agreement": {
+    "status": "PENDING_HUMAN_RATERS",
+    "sheet": "data/sample/annotation_sheet_30_recordings.csv",
+    "script": "scripts/compute_examiner_agreement.py"
+  }
+}

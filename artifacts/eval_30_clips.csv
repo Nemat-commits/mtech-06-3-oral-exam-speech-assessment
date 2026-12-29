@@ -1,0 +1,31 @@
+clip_id,accent_group,duration_s,wer,transcript,true_pause_count,pred_pause_count,true_pause_total_s,pred_pause_total_s,speech_rate_wpm,fluency_score,pronunciation_score
+CLIP-01,tts_en_us_male,6.759,0.0,Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.,0,0,0,0.0,115.4,100.0,100.0
+CLIP-02,tts_en_us_female,6.308,0.0,Software testing catches defects early. So Teams deliver reliable systems on schedule.,1,1,0.9,0.92,114.14,91.57,100.0
+CLIP-03,tts_en_us_male,5.797,0.0,Public libraries provide equal access to educational resources for every neighborhood.,1,1,1.25,1.26,113.85,88.03,100.0
+CLIP-04,tts_en_us_female,6.1,0.4,"Clear communication helps engineers, explain complex trade-offs to non-technical managers.",0,0,0,0.0,118.03,100.0,100.0
+CLIP-05,tts_en_us_male,6.395,0.0,Climate adaptation requires resilient water storage and smarter urban planning near rivers.,1,1,0.9,0.92,112.59,91.67,100.0
+CLIP-06,tts_en_us_female,6.484,0.0833,Machine learning models need careful validation. Before serving decisions in education.,2,2,1.85,1.89,101.79,54.92,96.88
+CLIP-07,tts_en_us_male,6.093,0.0,"Cybersecurity starts with strong passwords, regular software updates and user awareness.",0,0,0,0.0,108.32,77.32,100.0
+CLIP-08,tts_en_us_female,6.259,0.0,Modern agriculture saves fresh water. Using soil moisture sensors and drip irrigation.,1,1,0.9,0.93,115.04,91.43,100.0
+CLIP-09,tts_en_us_male,6.029,0.0909,Student collaboration builds confidence. While exposing hidden gaps in reasoning.,2,2,1.85,1.86,99.52,52.15,98.36
+CLIP-10,tts_en_us_female,5.515,0.0,Algorithmic Fairness audits reveal when automated systems penalize minority groups.,0,0,0,0.0,108.79,77.72,100.0
+CLIP-11,tts_en_us_male,7.096,0.0,Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.,1,1,0.9,0.92,109.92,71.06,100.0
+CLIP-12,tts_en_us_female,5.939,0.0,Software testing catches defects early. So Teams deliver reliable systems on schedule.,1,1,1.25,1.27,121.23,88.21,100.0
+CLIP-13,tts_en_us_male,5.718,0.0,Public libraries provide equal access to educational resources for every neighborhood.,0,0,0,0.0,115.43,100.0,100.0
+CLIP-14,tts_en_us_female,6.473,0.4,Clear communication helps engineers. Explain complex trade-offs to non-technical managers.,1,1,0.9,0.92,111.23,91.75,100.0
+CLIP-15,tts_en_us_male,6.011,0.0,Climate adaptation requires resilient water storage and smarter urban planning near rivers.,1,1,1.25,1.26,119.79,88.41,100.0
+CLIP-16,tts_en_us_female,5.937,0.0,"Machine learning models need careful validation, um, before serving decisions in education.",0,0,0,0.0,121.27,95.78,100.0
+CLIP-17,tts_en_us_male,6.467,0.0,Cybersecurity starts with strong passwords. Regular software updates and user awareness.,1,1,0.9,0.91,102.06,63.83,100.0
+CLIP-18,tts_en_us_female,5.93,0.0,Modern agriculture saves fresh water. Using soil moisture sensors and drip irrigation.,1,1,1.25,1.27,121.41,88.19,100.0
+CLIP-19,tts_en_us_male,5.357,0.0909,"Student collaboration builds confidence, while exposing hidden gaps in reasoning.",0,0,0,0.0,112.01,100.0,98.36
+CLIP-20,tts_en_us_female,5.933,0.0,Algorithmic fairness audits reveal. When automated systems penalize minority groups.,1,1,0.9,0.91,101.13,62.41,100.0
+CLIP-21,tts_en_us_male,6.646,0.0,Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.,1,1,1.25,1.26,117.36,89.41,100.0
+CLIP-22,tts_en_us_female,5.921,0.0,"Software testing catches defects early, so teams deliver reliable systems on schedule.",0,0,0,0.0,121.6,100.0,100.0
+CLIP-23,tts_en_us_male,6.128,0.0,Public Libraries Provide Equal Access To Educational Resources For Every Neighborhood,1,1,0.9,0.92,107.7,68.15,100.0
+CLIP-24,tts_en_us_female,6.114,0.4,Clear communication helps engineers. Explain complex trade-offs to non-technical managers.,1,1,1.25,1.26,117.76,88.59,100.0
+CLIP-25,tts_en_us_male,6.007,0.0,Climate adaptation requires resilient water storage and smarter urban planning near rivers.,0,0,0,0.0,119.85,100.0,100.0
+CLIP-26,tts_en_us_female,7.47,0.0833,Machine learning models need careful validation. Before serving decisions in education.,2,2,2.15,2.19,88.35,43.42,96.88
+CLIP-27,tts_en_us_male,6.085,0.0,Cybersecurity starts with strong passwords Regular software updates and user awareness,1,1,1.25,1.26,108.47,65.99,100.0
+CLIP-28,tts_en_us_female,5.873,0.0,"Modern agriculture saves fresh water, using soil moisture sensors and drip irrigation.",0,0,0,0.0,122.6,100.0,100.0
+CLIP-29,tts_en_us_male,6.973,0.0909,Student collaboration builds confidence. While exposing hidden gaps in reasoning.,2,2,2.15,2.18,86.04,40.49,98.36
+CLIP-30,tts_en_us_female,5.625,0.0,Algorithmic fairness audits reveal. When automated systems penalize minority groups.,1,1,1.25,1.27,106.67,63.53,100.0

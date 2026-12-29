@@ -1,0 +1,436 @@
+[
+  {
+    "clip_id": "CLIP-01",
+    "filename": "clip_01_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": -1,
+    "duration_s": 6.759,
+    "expected_text": "Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-02",
+    "filename": "clip_02_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 0,
+    "duration_s": 6.308,
+    "expected_text": "Software testing catches defects early so teams deliver reliable systems on schedule.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-03",
+    "filename": "clip_03_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 1,
+    "duration_s": 5.797,
+    "expected_text": "Public libraries provide equal access to educational resources for every neighborhood.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-04",
+    "filename": "clip_04_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": -1,
+    "duration_s": 6.1,
+    "expected_text": "Clear communication helps engineers explain complex tradeoffs to nontechnical managers.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-05",
+    "filename": "clip_05_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 0,
+    "duration_s": 6.395,
+    "expected_text": "Climate adaptation requires resilient water storage and smarter urban planning near rivers.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-06",
+    "filename": "clip_06_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 1,
+    "duration_s": 6.484,
+    "expected_text": "Machine learning models need careful validation um before serving decisions in education.",
+    "injected_pause_count": 2,
+    "injected_pause_total_s": 1.85,
+    "injected_pause_durations_s": [
+      1.25,
+      0.6
+    ],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-07",
+    "filename": "clip_07_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": -1,
+    "duration_s": 6.093,
+    "expected_text": "Cybersecurity starts with strong passwords regular software updates and user awareness.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-08",
+    "filename": "clip_08_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 0,
+    "duration_s": 6.259,
+    "expected_text": "Modern agriculture saves fresh water using soil moisture sensors and drip irrigation.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-09",
+    "filename": "clip_09_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 1,
+    "duration_s": 6.029,
+    "expected_text": "Student collaboration builds confidence uh while exposing hidden gaps in reasoning.",
+    "injected_pause_count": 2,
+    "injected_pause_total_s": 1.85,
+    "injected_pause_durations_s": [
+      1.25,
+      0.6
+    ],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-10",
+    "filename": "clip_10_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": -1,
+    "duration_s": 5.515,
+    "expected_text": "Algorithmic fairness audits reveal when automated systems penalize minority groups.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-11",
+    "filename": "clip_11_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 0,
+    "duration_s": 7.096,
+    "expected_text": "Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-12",
+    "filename": "clip_12_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 1,
+    "duration_s": 5.939,
+    "expected_text": "Software testing catches defects early so teams deliver reliable systems on schedule.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-13",
+    "filename": "clip_13_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": -1,
+    "duration_s": 5.718,
+    "expected_text": "Public libraries provide equal access to educational resources for every neighborhood.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-14",
+    "filename": "clip_14_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 0,
+    "duration_s": 6.473,
+    "expected_text": "Clear communication helps engineers explain complex tradeoffs to nontechnical managers.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-15",
+    "filename": "clip_15_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 1,
+    "duration_s": 6.011,
+    "expected_text": "Climate adaptation requires resilient water storage and smarter urban planning near rivers.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-16",
+    "filename": "clip_16_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": -1,
+    "duration_s": 5.937,
+    "expected_text": "Machine learning models need careful validation um before serving decisions in education.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-17",
+    "filename": "clip_17_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 0,
+    "duration_s": 6.467,
+    "expected_text": "Cybersecurity starts with strong passwords regular software updates and user awareness.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-18",
+    "filename": "clip_18_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 1,
+    "duration_s": 5.93,
+    "expected_text": "Modern agriculture saves fresh water using soil moisture sensors and drip irrigation.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-19",
+    "filename": "clip_19_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": -1,
+    "duration_s": 5.357,
+    "expected_text": "Student collaboration builds confidence uh while exposing hidden gaps in reasoning.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-20",
+    "filename": "clip_20_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 0,
+    "duration_s": 5.933,
+    "expected_text": "Algorithmic fairness audits reveal when automated systems penalize minority groups.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-21",
+    "filename": "clip_21_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 1,
+    "duration_s": 6.646,
+    "expected_text": "Renewable energy lowers carbon emissions and creates sustainable engineering jobs across growing cities.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-22",
+    "filename": "clip_22_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": -1,
+    "duration_s": 5.921,
+    "expected_text": "Software testing catches defects early so teams deliver reliable systems on schedule.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-23",
+    "filename": "clip_23_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 0,
+    "duration_s": 6.128,
+    "expected_text": "Public libraries provide equal access to educational resources for every neighborhood.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 0.9,
+    "injected_pause_durations_s": [
+      0.9
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-24",
+    "filename": "clip_24_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 1,
+    "duration_s": 6.114,
+    "expected_text": "Clear communication helps engineers explain complex tradeoffs to nontechnical managers.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-25",
+    "filename": "clip_25_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": -1,
+    "duration_s": 6.007,
+    "expected_text": "Climate adaptation requires resilient water storage and smarter urban planning near rivers.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-26",
+    "filename": "clip_26_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 0,
+    "duration_s": 7.47,
+    "expected_text": "Machine learning models need careful validation um before serving decisions in education.",
+    "injected_pause_count": 2,
+    "injected_pause_total_s": 2.15,
+    "injected_pause_durations_s": [
+      0.9,
+      1.25
+    ],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-27",
+    "filename": "clip_27_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 1,
+    "duration_s": 6.085,
+    "expected_text": "Cybersecurity starts with strong passwords regular software updates and user awareness.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-28",
+    "filename": "clip_28_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": -1,
+    "duration_s": 5.873,
+    "expected_text": "Modern agriculture saves fresh water using soil moisture sensors and drip irrigation.",
+    "injected_pause_count": 0,
+    "injected_pause_total_s": 0,
+    "injected_pause_durations_s": [],
+    "expected_filled_pauses": 0
+  },
+  {
+    "clip_id": "CLIP-29",
+    "filename": "clip_29_m.wav",
+    "voice": "Microsoft David Desktop",
+    "accent_group": "tts_en_us_male",
+    "sapi_rate": 0,
+    "duration_s": 6.973,
+    "expected_text": "Student collaboration builds confidence uh while exposing hidden gaps in reasoning.",
+    "injected_pause_count": 2,
+    "injected_pause_total_s": 2.15,
+    "injected_pause_durations_s": [
+      0.9,
+      1.25
+    ],
+    "expected_filled_pauses": 1
+  },
+  {
+    "clip_id": "CLIP-30",
+    "filename": "clip_30_f.wav",
+    "voice": "Microsoft Zira Desktop",
+    "accent_group": "tts_en_us_female",
+    "sapi_rate": 1,
+    "duration_s": 5.625,
+    "expected_text": "Algorithmic fairness audits reveal when automated systems penalize minority groups.",
+    "injected_pause_count": 1,
+    "injected_pause_total_s": 1.25,
+    "injected_pause_durations_s": [
+      1.25
+    ],
+    "expected_filled_pauses": 0
+  }
+]
